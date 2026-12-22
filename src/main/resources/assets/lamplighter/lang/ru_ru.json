@@ -1,0 +1,22 @@
+{
+  "itemGroup.lamplighter": "Свеченосец",
+  "entity.lamplighter.lamplighter": "Свеченосец",
+  "block.lamplighter.extinguished_torch": "Потухший факел",
+  "block.lamplighter.extinguished_torch.tooltip": "Зажгите огнивом или кремнёвым огарком.",
+  "block.lamplighter.false_lantern": "Ложный фонарь",
+  "block.lamplighter.false_lantern.tooltip": "Бледная приманка. Щёлкает и гаснет, когда вы подходите.",
+  "block.lamplighter.salt_torch": "Соляной факел",
+  "block.lamplighter.salt_torch.tooltip": "Свеченосец не войдёт в его бледный свет.",
+  "item.lamplighter.miners_bell": "Звонок шахтёра",
+  "item.lamplighter.miners_bell.tooltip": "Оглушает и отпугивает Свеченосца в радиусе 16 блоков.",
+  "item.lamplighter.flint_wick": "Кремнёвый огарок",
+  "item.lamplighter.flint_wick.tooltip": "Быстро перезажигает потухшие факелы.",
+  "item.lamplighter.diary_page_1": "Обрывок дневника I",
+  "item.lamplighter.diary_page_2": "Обрывок дневника II",
+  "item.lamplighter.diary_page_3": "Обрывок дневника III",
+  "item.lamplighter.lamplighter_spawn_egg": "Яйцо призыва Свеченосца",
+  "lore.lamplighter.page.hint": "ПКМ, чтобы прочитать",
+  "lore.lamplighter.page.1": "«День 14. Артель Угольной вахты снова гасит фонари на нижнем горизонте. За крепью слышен стук, но там никого нет.»",
+  "lore.lamplighter.page.2": "«День 21. Пока смотришь на него издалека — он замирает на месте. Вблизи взгляд только злит его. Не подпускай его ближе, чем на шесть шагов.»",
+  "lore.lamplighter.page.3": "«День 27. Он боится соли и резкого звона. Не иди на бледный фонарь в темноте — это приманка.»"
+}
